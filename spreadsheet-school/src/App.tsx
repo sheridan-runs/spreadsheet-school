@@ -56,7 +56,7 @@ function App() {
       title: 'Logic Rules (IF)',
       description: 'Allows your spreadsheet to make decisions. It checks if a statement is true or false, and returns a different result for each outcome.',
       explanation: "The IF function runs a logical test to see if a specific condition is met. If the condition is true, it returns one value; if false, it returns another. Think of it like a bouncer at a club: 'IF you are over 18, come in (True); otherwise, go home (False).'",
-      tip: 'We automatically add quotes for text results. Just type Bonus and we handle the rest.',
+      tip: 'Quotes get added to text results for you. Just type Bonus.',
       inputs: [
         { id: 'condition', label: 'The Logical Test', defaultValue: 'B2 > 1000', placeholder: 'e.g. B2 > 1000' },
         { id: 'trueVal', label: 'Result if YES (True)', defaultValue: 'Bonus', placeholder: 'Bonus' },
@@ -95,7 +95,7 @@ function App() {
       title: 'Combine Text (TEXTJOIN)',
       description: 'Merges text from multiple cells. Unlike CONCATENATE, this lets you pick a separator (like a comma) and ignores empty cells.',
       explanation: "TEXTJOIN combines text from multiple strings or ranges, separating them with a specified delimiter (like a comma). It is smarter than CONCATENATE because it can automatically ignore empty cells. Great for creating comma-separated lists from a column of names.",
-      tip: 'We automatically handle the separator quotes for you. Just type a comma.',
+      tip: 'The separator gets its quotes added for you. Just type a comma.',
       inputs: [
         { id: 'delimiter', label: 'The Separator', defaultValue: ', ', placeholder: ', ' },
         { id: 'range', label: 'The cells to combine', defaultValue: 'A2:A10', placeholder: 'A2:A10' },
@@ -127,7 +127,7 @@ function App() {
     {
       id: 'importrange',
       title: 'Link Sheets (IMPORTRANGE)',
-      description: 'The Google Sheets superpower. Pulls live data from a completely different spreadsheet file into your current one.',
+      description: 'Pulls live data from another spreadsheet file into this one. One of the most useful things Google Sheets can do.',
       explanation: "IMPORTRANGE allows you to import a range of cells from one Google Sheets spreadsheet into another. It creates a live link between files. Think of it like a tunnel connecting two different buildings, allowing data to flow from one to the other.",
       tip: 'The first time you use this, you will see a #REF! error. Hover over the cell and click "Allow Access" to connect the sheets.',
       inputs: [
@@ -409,7 +409,7 @@ function App() {
                   Formula Debugger
                 </h2>
                 <p className="text-slate-600 mt-2">
-                  Getting a <strong>#NAME?</strong> error? Paste your broken Excel or Google Sheets formula below, and we'll fix the syntax instantly.
+                  Getting a <strong>#NAME?</strong> error? Paste your broken Excel or Google Sheets formula below to see what's wrong and fix it in one click.
                 </p>
               </div>
               <FormulaChecker />
@@ -439,7 +439,7 @@ function App() {
               </div>
               <h2 className="text-2xl md:text-3xl font-bold text-white">Need more than a cheat sheet?</h2>
               <p className="text-slate-400 max-w-xl mx-auto text-lg">
-                If your spreadsheet problems can't be fixed with a VLOOKUP, you might need a CFO. We build custom financial models and dashboards for founders.
+                If your spreadsheet problems can't be fixed with a VLOOKUP, you might need a CFO. I build cash flow forecasts and financial models for business owners.
               </p>
               <a href="https://nurture.kiwi" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-sheet-green hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl transition-all hover:scale-105 shadow-lg shadow-green-900/20">
                 Work with Nurture <ArrowUpRight size={18} />
